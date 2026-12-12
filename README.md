@@ -49,6 +49,7 @@ These resources contain only legally-accessible public data however I accept no 
 | CSE Facebook Search | [cse.google.com/...](https://cse.google.com/cse?cx=95ae46262a5f2958e) | Search all of Facebook | No |
 | CSE Dating Search | [cse.google.com/...](https://cse.google.com/cse?cx=c7b340447e1e12653) | Dating Profile Search | No |
 | Yandex.ru | [yandex.ru](https://yandex.ru/search) | For searching names; different results from Google | No |
+| UserSearch.com | [usersearch.com](https://usersearch.com/) | Username, email and phone research with integrated premium data; paid data access | No for some username searches; yes for full access |
 
 ---
 
